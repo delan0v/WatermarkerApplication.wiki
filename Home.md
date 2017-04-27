@@ -1,0 +1,1 @@
+Aplikacja służąca do steganografii dokumentów cyfrowych o rozszerzeniu docx
